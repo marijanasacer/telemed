@@ -1,0 +1,1 @@
+Ovo je aplikacija za mjerenje i praćenje krvnog tlaka.
